@@ -1,5 +1,17 @@
 [
   {
+    "titre": "Télécharger le dossier du colloque",
+    "date": "15/12/2026",
+    "lieu": "Fès, Maroc",
+    "topics": [
+      "Sciences",
+      "Recherche Scientifique"
+    ],
+    "lien": "http://www.usmba.ac.ma/~usmba2/wp-content/uploads/2026/04/Les-sciences-sociales-a-lere-de-lintelligence-artificielle.pdf",
+    "source": "USMBA",
+    "visuel_url": ""
+  },
+  {
     "titre": "Forum Diplomatique",
     "date": "15/12/2026",
     "lieu": "Fès, Maroc",
