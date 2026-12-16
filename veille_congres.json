@@ -1,14 +1,15 @@
 [
   {
-    "titre": "Forum Diplomatique",
-    "date": "15/12/2026",
-    "lieu": "Fès, Maroc",
+    "titre": "Congrès International des Sciences du Sport et de la Performance",
+    "date": "18/11/2026",
+    "lieu": "Kénitra, Maroc",
     "topics": [
-      "Sciences",
-      "Recherche Scientifique"
+      "Sciences du Sport",
+      "Physiologie",
+      "EPS"
     ],
-    "lien": "http://www.usmba.ac.ma/~usmba2/forum-diplomatique/",
-    "source": "USMBA",
+    "lien": "https://www.uit.ac.ma/category/evenement/",
+    "source": "UIT",
     "visuel_url": ""
   }
 ]
